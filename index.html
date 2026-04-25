@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  
+  <!-- 📱 WAJIB untuk HP -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Rafita Game 💖</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: #fdf4f7;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      height: 100vh;
+    }
+
+    #gameWrapper {
+      width: 100%;
+      max-width: 400px;
+
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    #gameCanvas {
+      width: 90vw;
+      max-width: 350px;
+      height: auto;
+      display: block;
+    }
+
+    #controls {
+      margin-top: 15px;
+      text-align: center;
+    }
+
+    #controls button {
+      font-size: 18px;
+      padding: 12px;
+      margin: 5px;
+      border-radius: 10px;
+      border: none;
+      background: #f8cdd4;
+    }
+
+    #actionBtn {
+      margin-top: 10px;
+      padding: 10px 20px;
+      font-size: 14px;
+      border-radius: 10px;
+      border: none;
+      background: #ff8fb1;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="gameWrapper">
+
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- 🎬 VIDEO -->
+    <video id="endingVideo" style="display:none; width:100%;" playsinline>
+      <source src="https://raw.githubusercontent.com/alfianryuma17-dev/lagu-rafita/main/Video_Animasi_Karakter_Berpelukan.mp4" type="video/mp4">
+    </video>
+
+    <!-- 💖 BUTTON MOBILE -->
+    <button id="actionBtn" onclick="triggerVideo()" style="display:none;">
+      💖 Lanjut
+    </button>
+
+    <!-- 🎮 CONTROLS -->
+    <div id="controls">
+      <button onclick="move('up')">⬆️</button><br>
+      <button onclick="move('left')">⬅️</button>
+      <button onclick="move('down')">⬇️</button>
+      <button onclick="move('right')">➡️</button>
+      <button id="actionBtn" onclick="triggerVideo()" style="display:none;">
+  💖
+</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
